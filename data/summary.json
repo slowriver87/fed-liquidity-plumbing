@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-25",
-  "h41_week": "2026-11-18",
-  "rates_date": "2026-11-24",
-  "reserves_T": 2.98,
-  "tga_B": 916.6,
-  "netliq_T": 5.825,
-  "netliq_13w_B": 33,
-  "sofr": 3.94,
+  "updated": "2026-11-27",
+  "h41_week": "2026-11-25",
+  "rates_date": "2026-11-25",
+  "reserves_T": 2.964,
+  "tga_B": 902.0,
+  "netliq_T": null,
+  "netliq_13w_B": null,
+  "sofr": 3.95,
   "effr": 3.88,
   "iorb": 3.9,
-  "sofr_iorb_bp": 4,
+  "sofr_iorb_bp": 5,
   "effr_iorb_bp": -2,
-  "srf_B": 0.0,
+  "srf_B": 23.15,
   "onrrp_B": 0.3,
   "range": [
     3.75,
@@ -47,13 +47,13 @@
     },
     {
       "name": "Net liquidity, 13-wk change",
-      "status": "good",
-      "label": "Ample"
+      "status": "none",
+      "label": "Not known"
     },
     {
       "name": "SOFR minus IORB",
-      "status": "warn",
-      "label": "Tightening"
+      "status": "crit",
+      "label": "Stressed"
     },
     {
       "name": "Fed funds minus IORB",
@@ -62,8 +62,8 @@
     },
     {
       "name": "Standing repo facility usage",
-      "status": "good",
-      "label": "Ample"
+      "status": "warn",
+      "label": "Tightening"
     },
     {
       "name": "Fed loans to banks",
