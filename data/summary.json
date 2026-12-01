@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "h41_week": "2026-11-25",
-  "rates_date": "2026-11-25",
+  "rates_date": "2026-11-27",
   "reserves_T": 2.964,
   "tga_B": 902.0,
   "netliq_T": null,
   "netliq_13w_B": null,
-  "sofr": 3.95,
+  "sofr": 3.98,
   "effr": 3.88,
   "iorb": 3.9,
-  "sofr_iorb_bp": 5,
+  "sofr_iorb_bp": 8,
   "effr_iorb_bp": -2,
-  "srf_B": 23.15,
-  "onrrp_B": 0.3,
+  "srf_B": 41.668,
+  "onrrp_B": 0.2,
   "range": [
     3.75,
     4.0
@@ -62,8 +62,8 @@
     },
     {
       "name": "Standing repo facility usage",
-      "status": "warn",
-      "label": "Tightening"
+      "status": "crit",
+      "label": "Stressed"
     },
     {
       "name": "Fed loans to banks",
