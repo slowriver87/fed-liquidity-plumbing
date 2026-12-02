@@ -11,8 +11,8 @@
   "iorb": 3.9,
   "sofr_iorb_bp": 12,
   "effr_iorb_bp": -1,
-  "srf_B": 34.01,
-  "onrrp_B": 0.6,
+  "srf_B": 2.604,
+  "onrrp_B": 0.9,
   "range": [
     3.75,
     4.0
@@ -62,8 +62,8 @@
     },
     {
       "name": "Standing repo facility usage",
-      "status": "crit",
-      "label": "Stressed"
+      "status": "good",
+      "label": "Ample"
     },
     {
       "name": "Fed loans to banks",
