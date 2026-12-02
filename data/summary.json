@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "h41_week": "2026-11-25",
   "rates_date": "2026-11-30",
   "reserves_T": 2.964,
@@ -11,8 +11,8 @@
   "iorb": 3.9,
   "sofr_iorb_bp": 13,
   "effr_iorb_bp": -1,
-  "srf_B": 41.668,
-  "onrrp_B": 0.2,
+  "srf_B": 34.01,
+  "onrrp_B": 0.6,
   "range": [
     3.75,
     4.0
